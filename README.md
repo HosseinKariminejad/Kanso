@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 148" width="100%" role="img" aria-label="OPEN Studio Banner">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 148" width="100%" role="img" aria-label="Kanso Studio Banner">
   <defs>
     <linearGradient id="skyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0B0F19"/>
@@ -14,26 +14,26 @@
   <rect width="920" height="148" rx="10" fill="url(#skyGrad)"/>
   <rect x="0.75" y="0.75" width="918.5" height="146.5" rx="9.25" fill="none" stroke="#1E293B" stroke-width="1.5"/>
   <rect x="36" y="34" width="4" height="80" rx="2" fill="url(#accentLine)"/>
-  <text x="56" y="54" fill="#38BDF8" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="700" letter-spacing="2.5">OPEN STUDIO · DESKTOP EDITOR</text>
-  <text x="56" y="92" fill="#F8FAFC" font-family="Calibri, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="700">OPEN</text>
+  <text x="56" y="54" fill="#38BDF8" font-family="Consolas, 'Courier New', monospace" font-size="12" font-weight="700" letter-spacing="2.5">Kanso STUDIO · DESKTOP EDITOR</text>
+  <text x="56" y="92" fill="#F8FAFC" font-family="Calibri, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="700">Kanso</text>
   <text x="158" y="92" fill="#94A3B8" font-family="Calibri, 'Segoe UI', Arial, sans-serif" font-size="20" font-weight="400">Code &amp; Note Editor with Interactive Runner</text>
   <text x="56" y="120" fill="#7DD3FC" font-family="Consolas, 'Courier New', monospace" font-size="12">PyQt5 · QProcess Interactive I/O · 6 Built-in Themes · Focus Mode · JSON Persistence</text>
 </svg>
 
-# OPEN
+# Kanso
 
 [![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square)](https://www.python.org/)
 [![GUI Framework](https://img.shields.io/badge/GUI-PyQt5-41CD52?style=flat-square)](https://pypi.org/project/PyQt5/)
 [![Config](https://img.shields.io/badge/Config-JSON-0284C7?style=flat-square)](https://www.json.org/)
 [![Status](https://img.shields.io/badge/Build-Desktop%20App-0F172A?style=flat-square)](#overview)
 
-**OPEN** is a single-file desktop code and note editor built with **PyQt5**, combining customizable light/dark themes, Python syntax highlighting, editing helpers, focus mode, and an interactive bottom terminal powered by `QProcess` for running scripts that accept `input()`.
+**Kanso** is a single-file desktop code and note editor built with **PyQt5**, combining customizable light/dark themes, Python syntax highlighting, editing helpers, focus mode, and an interactive bottom terminal powered by `QProcess` for running scripts that accept `input()`.
 
 ---
 
 ## Overview
 
-Implemented in `main.py` (`TextEditor`, window title `OPEN`, default geometry `100, 100, 920, 700`), the application provides file management (`New`, `Open`, `Save`, `Save As...`, `Exit`), search/replace, code snippets, and live Python execution (`python -u <file_path>`). Created by **Hossein Kariminejad** (`CreatorDialog`).
+Implemented in `main.py` (`TextEditor`, window title `Kanso`, default geometry `100, 100, 920, 700`), the application provides file management (`New`, `Kanso`, `Save`, `Save As...`, `Exit`), search/replace, code snippets, and live Python execution (`python -u <file_path>`). Created by **Hossein Kariminejad** (`CreatorDialog`).
 
 ---
 
@@ -52,7 +52,7 @@ Implemented in `main.py` (`TextEditor`, window title `OPEN`, default geometry `1
 flowchart TB
     subgraph MainWindow["TextEditor (QMainWindow)"]
         MenuBar["Menu & Toolbar\nFile · Edit · Snippets · Customize"]
-        ButtonBar["Quick Bar\nOpen File · New File · Creator"]
+        ButtonBar["Quick Bar\nKanso File · New File · Creator"]
         Splitter["Vertical QSplitter"]
         Status["StatusBar & QTimer (30s Auto-Save)"]
     end
@@ -72,7 +72,7 @@ flowchart TB
     subgraph DialogsAndConfig["Dialogs & Persistence"]
         CustDlg["CustomizeDialog"]
         CreatorDlg["CreatorDialog"]
-        Cfg["~/.open_editor_config.json"]
+        Cfg["~/.Kanso_editor_config.json"]
     end
 
     MenuBar --> Splitter
@@ -96,7 +96,7 @@ flowchart TB
 
 ### Editor & Code Assistance (`EditorArea` & `TextEditor`)
 * **Line Numbers & Current Line Highlight:** Optional left gutter (`LineNumberArea`) with active-line accent coloring and full-width current-line highlight (`highlight_current_line`).
-* **Python Syntax Highlighting (`SimplePythonHighlighter`):** Highlights Python keywords, built-in names (`print`, `len`, `range`, `open`, `int`, `str`, `float`, `list`, `dict`, `set`, `type`, `input`), single/double-quoted strings, `#` comments, and numbers using theme palette colors.
+* **Python Syntax Highlighting (`SimplePythonHighlighter`):** Highlights Python keywords, built-in names (`print`, `len`, `range`, `Kanso`, `int`, `str`, `float`, `list`, `dict`, `set`, `type`, `input`), single/double-quoted strings, `#` comments, and numbers using theme palette colors.
 * **Smart Editing Helpers:**
   * Auto-pairs `()`, `[]`, `{}`, `""`, and `''` (including skipping over a matching closing quote).
   * Smart auto-indent on Enter/Return, preserving indentation and adding 4 spaces after lines ending with `:`.
@@ -141,7 +141,7 @@ python "main.py"
 | Shortcut | Action |
 | :--- | :--- |
 | `Ctrl+N` | New File |
-| `Ctrl+O` | Open File |
+| `Ctrl+O` | Kanso File |
 | `Ctrl+S` | Save File |
 | `Ctrl+Q` | Exit Application |
 | `Ctrl+F` | Toggle Find & Replace Bar |
@@ -150,11 +150,11 @@ python "main.py"
 | `Ctrl+R` | Save (if dirty) and Run Current Saved File |
 
 ### Menu & Bar Controls
-* **File:** `New`, `Open`, `Save`, `Save As...`, `Exit` (supports `*.py`, `*.txt`, and `*.*` file dialogs with unsaved-change confirmation prompts).
+* **File:** `New`, `Kanso`, `Save`, `Save As...`, `Exit` (supports `*.py`, `*.txt`, and `*.*` file dialogs with unsaved-change confirmation prompts).
 * **Edit:** `Find & Replace` (`Find Next`, `Replace`), `Duplicate Line (Ctrl+D)`, `Toggle Comment (Ctrl+/)`, `Clean Extra Blank Lines`, `Tabs to 4 Spaces`, `Run`, `Stop`.
 * **Snippets:** `if __name__ == '__main__'`, `def function(...)`, `class Item(...)`, `try / except`.
 * **Customize:** `Customize UI`, `Quick Dark / Light`, `Focus Mode`, `Creator`.
-* **Quick Bar & File Banner:** `Open File`, `New File`, `Creator`, `Focus`, and `Terminal`.
+* **Quick Bar & File Banner:** `Kanso File`, `New File`, `Creator`, `Focus`, and `Terminal`.
 
 ---
 
@@ -163,7 +163,7 @@ python "main.py"
 | Path | Type | Purpose |
 | :--- | :--- | :--- |
 | `main.py` | Source file | Complete application containing `CreatorDialog`, `InteractiveTerminal`, `SimplePythonHighlighter`, `LineNumberArea`, `EditorArea`, `CustomizeDialog`, and `TextEditor`. |
-| `~/.open_editor_config.json` | JSON config | Persisted user settings loaded on startup and written when customization or focus mode changes. |
+| `~/.Kanso_editor_config.json` | JSON config | Persisted user settings loaded on startup and written when customization or focus mode changes. |
 
 ### Persisted Settings (`DEFAULT_SETTINGS`)
 
