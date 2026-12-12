@@ -33,7 +33,7 @@
 
 ## Overview
 
-Implemented in `notepad(good,pyqt5).py` (`TextEditor`, window title `OPEN`, default geometry `100, 100, 920, 700`), the application provides file management (`New`, `Open`, `Save`, `Save As...`, `Exit`), search/replace, code snippets, and live Python execution (`python -u <file_path>`). Created by **Hossein Kariminejad** (`CreatorDialog`).
+Implemented in `main.py` (`TextEditor`, window title `OPEN`, default geometry `100, 100, 920, 700`), the application provides file management (`New`, `Open`, `Save`, `Save As...`, `Exit`), search/replace, code snippets, and live Python execution (`python -u <file_path>`). Created by **Hossein Kariminejad** (`CreatorDialog`).
 
 ---
 
@@ -129,7 +129,7 @@ flowchart TB
 
 ```bash
 pip install PyQt5
-python "notepad(good,pyqt5).py"
+python "main.py"
 ```
 
 ---
@@ -162,7 +162,7 @@ python "notepad(good,pyqt5).py"
 
 | Path | Type | Purpose |
 | :--- | :--- | :--- |
-| `notepad(good,pyqt5).py` | Source file | Complete application containing `CreatorDialog`, `InteractiveTerminal`, `SimplePythonHighlighter`, `LineNumberArea`, `EditorArea`, `CustomizeDialog`, and `TextEditor`. |
+| `main.py` | Source file | Complete application containing `CreatorDialog`, `InteractiveTerminal`, `SimplePythonHighlighter`, `LineNumberArea`, `EditorArea`, `CustomizeDialog`, and `TextEditor`. |
 | `~/.open_editor_config.json` | JSON config | Persisted user settings loaded on startup and written when customization or focus mode changes. |
 
 ### Persisted Settings (`DEFAULT_SETTINGS`)
